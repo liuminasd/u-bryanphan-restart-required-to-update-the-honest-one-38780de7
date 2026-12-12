@@ -10,6 +10,12 @@ need is the one that will not come back. One line, 148 characters.
 
 Revision note: second pass -- clarified why the line works (the pain is
 not the restart, it is losing the one tab that mattered); output unchanged.
+
+Third pass, 2026-12-12: the popup is honest in a specific way. It
+admits the restart is a lottery, names the stakes in unsaved tabs,
+and spoils the outcome the reader already fears. That structure --
+announcement, gamble, spoiler -- is what makes one line land fast.
+Nothing about the entry text changes in this pass; only this note.
 """
 
 import os
